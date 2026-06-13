@@ -1,13 +1,20 @@
 {
   "name": "multimodal-annotation",
   "displayName": "multimodal-annotation",
-  "description": "",
-  "publisher": "unknown",
-  "homepage": "",
-  "version": "0.0.0",
-  "license": "UNLICENSED",
+  "description": "A multimodal data annotation timeline and MCAP slicing pipeline for Foxglove Studio.",
+  "publisher": "Agahan Yuldashev",
+  "author": "Agahan Yuldashev & Safwan Bin Seruji",
+  "homepage": "https://github.com/Frato70/foxglove-ultimate-annotator",
+  "version": "1.0.0",
+  "license": "MIT",
   "main": "./dist/extension.js",
-  "keywords": [],
+  "keywords": [
+    "foxglove",
+    "robotics",
+    "annotation",
+    "mcap",
+    "timeline"
+  ],
   "scripts": {
     "build": "foxglove-extension build",
     "foxglove:prepublish": "foxglove-extension build --mode production",
