@@ -22,3 +22,9 @@ This project is split into two components to bypass browser memory limitations w
 2. Install dependencies:
    ```bash
    npm install
+
+   ---
+
+## Author
+**[Agahan Yuldashev & Sawfan Bin Seruji]** Project — [Hochschule Karlsruhe – University of Applied Sciences (HKA)]
+GitHub: [@Frato70](https://github.com/Frato70)
