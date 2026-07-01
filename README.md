@@ -6,7 +6,7 @@ A professional, end-to-end robotics data annotation pipeline for Foxglove Studio
 
 This project is split into two components to bypass browser memory limitations when handling massive `.mcap` files:
 
-1. **The Visual Frontend (TypeScript/React):** A Foxglove Studio extension featuring a DaVinci Resolve-style visual timeline. Users can scrub playback, drag handles to define time windows, link cross-sensor events using identical event names, and selectively export "Instruction Configs".
+1. **The Visual Frontend (TypeScript/React):** A Foxglove Studio extension featuring a **DaVinci Resolve-style** visual timeline. Users can scrub playback, drag handles to define time windows, link cross-sensor events using identical event names, and selectively export "Instruction Configs".
 2. **The Backend Slicer (Python):** A robust script that reads the exported Config JSON and safely slices massive, gigabyte `.mcap` files into lightweight, machine-learning-ready Ground Truth bags.
 
 ---
