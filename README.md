@@ -26,5 +26,5 @@ This project is split into two components to bypass browser memory limitations w
    ---
 
 ## Author
-**[Agahan Yuldashev & Sawfan Bin Seruji]** Project — [Hochschule Karlsruhe – University of Applied Sciences (HKA)]
+**Agahan Yuldashev** Project — [Hochschule Karlsruhe – University of Applied Sciences (HKA)]
 GitHub: [@Frato70](https://github.com/Frato70)
